@@ -2,6 +2,8 @@
 
 Explore how the position of a pole or zero changes a digital filter, then apply the design to an example ECG recording. The example below follows one filter from its pole-zero diagram to its frequency response and its output on 1,000 ECG samples.
 
+I developed this filter-design tool in 2022 for the Digital Signal Processing course at Cairo University during my bachelor’s degree. Prof. Dr. Tamer Basha (Cairo University and Harvard Medical School) taught the course. I updated this README in November 2026 to make the project easier to explore. [Original 2022 code](https://github.com/MohamedMostafa23/Z-Digital-Filter/commit/9bcc7bee9e7e9f1baf86b809067d4b4fefe642c3)
+
 ## A filter that removes a constant offset
 
 ![A zero at 1 and a pole at 0.8 on the real axis. The corresponding magnitude response starts at zero and rises to about 1.11 at Nyquist.](docs/figures/pole-zero-response.png)
